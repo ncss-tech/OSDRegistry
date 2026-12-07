@@ -2,7 +2,7 @@ LOCATION PIGGSVILLE             WI
 
 Tentative Series
 IRD. KDP-NI-CSM
-09/2026
+12/2026
 
 PIGGSVILLE SERIES
 
@@ -25,10 +25,10 @@ TYPICAL PEDON: Piggsville silt loam on a 2 percent slope, in a vacant residentia
 
  ^Bwu2--56 to 102 centimeters (22 to 40 inches); dark grayish brown (10YR 4/2), light brownish gray (10YR 6/2), dry; very artifactual silt loam; relict weak medium subangular blocky structure; friable; 10 percent gravel; 5 percent channer sized glass artifacts, 10 percent gravel sized coal combustion byproducts, and 15 percent gravel sized brick artifacts; strongly effervescent; moderately alkaline, (pH 8.0); clear smooth boundary; (combined thickness of the ^Bwu horizons is 35 to 100 centimeters)
 
- ^Cu--102 to 200 centimeters (40 to 79 inches); 60 percent dark brown (10YR 3/3), yellowish brown (10YR 5/4) dry, and 40 percent dark grayish brown (2.5Y 4/2), light olive brown (2.5Y 5/3) dry; extremely artifactual silt loam; massive; friable;  10 percent cobble sized concrete artifacts, 10 percent cobble sized metal artifacts, 10 percent cobble sized brick artifacts, 10 percent channer size glass artifacts, 15 percent cobble sized artifacts of coal combustion byproducts, and 40 percent cobble sized artifacts of untreated wood; strongly effervescent; moderately alkaline (pH 8.0)
+ ^Cu--102 to 200 centimeters (40 to 79 inches); 60 percent dark brown (10YR 3/3), yellowish brown (10YR 5/4) dry, and 40 percent dark grayish brown (2.5Y 4/2), light olive brown (2.5Y 5/3) dry; very gravelly artifactual silt loam; massive; friable; 5 percent gravel, 13 percent cobble sized concrete artifacts, 2 percent cobble sized metal artifacts, 12 percent cobble sized brick artifacts, 10 percent channer size glass artifacts, 7 percent cobble sized artifacts of coal combustion byproducts, and 20 percent cobble sized artifacts of untreated wood; strongly effervescent; moderately alkaline (pH 8.0)
 
 TYPE LOCATION: Milwaukee County, Wisconsin; located about 15 meters south and 13 meters east of the intersection of West Brown Street and North 24th Street.
- 
+
 USGS Quadrangle: Milwaukee, WI 
 Latitude: 43.056167 
 Longitude: -87.94295
@@ -70,7 +70,7 @@ Clay content: 15 to 27 percent
 Sand content: 15 to 50 percent sand  
 Rock fragments: 0 to 35 percent  
 Human artifacts: 35 to 60 percent
-  
+
 ^Cu horizon:
 Hue: 10YR or 2.5YR
 Value: 3 to 6.
