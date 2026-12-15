@@ -35,24 +35,33 @@ jobs:
     - run: R CMD build --no-manual ../OSDRegistry
     - run: Rscript -e 'system2("R", paste0(sprintf("CMD INSTALL OSDRegistry_%s.tar.gz", read.dcf("DESCRIPTION")[,"Version"])))'
     - run: Rscript -e 'OSDRegistry::refresh_registry()'
-    - run: Rscript -e 'system(sprintf("zip OSD_%s.zip OSD/*/*", Sys.Date()))'
-    - run: Rscript -e 'system(sprintf("zip SC_%s.zip SC/*", Sys.Date()))'
-    - run: zip OSD-data-snapshot.zip OSD_*.zip
-    - run: zip SC-data-snapshot.zip SC_*.zip
+    - run: git config user.email github-actions@github.com
+    - run: git config user.name SeriesCuratorBot
+    - run: git add OSD/*/*.txt
+    - run: git commit -m "OSD Data Refresh - $(date +%F)"
+    - name: Build OSD snapshot from committed tree
+      run: |
+        echo "OSD_SNAPSHOT_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+        Rscript -e 'OSDRegistry:::build_osd_snapshot(commit_sha = system2("git", "rev-parse HEAD", stdout = TRUE))'
+    - run: zip OSD-data-snapshot.zip OSD_*.zip osd-snapshot-manifest.json
+    - name: Verify OSD snapshot contents and provenance
+      run: |
+        unzip -Z1 OSD-data-snapshot.zip | grep -Fxq "osd-snapshot-manifest.json"
+        unzip -Z1 OSD-data-snapshot.zip | grep -Fxq "OSD_$(date +%F).zip"
+        unzip -p OSD-data-snapshot.zip osd-snapshot-manifest.json | grep -Fq "\"repository\":\"ncss-tech/OSDRegistry\""
+        unzip -p OSD-data-snapshot.zip osd-snapshot-manifest.json | grep -Fq "\"commit_sha\":\"${OSD_SNAPSHOT_SHA}\""
     - uses: actions/upload-artifact@v4
       with:
         name: OSD-data-snapshot
         path: "OSD-data-snapshot.zip"
+    - run: Rscript -e 'system(sprintf("zip SC_%s.zip SC/*", Sys.Date()))'
+    - run: zip SC-data-snapshot.zip SC_*.zip
     - uses: actions/upload-artifact@v4
       with:
         name: SC-data-snapshot
         path: "SC-data-snapshot.zip"
-    - run: git config user.email github-actions@github.com
-    - run: git config user.name SeriesCuratorBot
-    - run: git add OSD/*/*.txt
-    - run: Rscript -e 'system(sprintf("git commit -am \"OSD Data Refresh - %s\"", Sys.Date()))'
     - run: git add SC/*
-    - run: Rscript -e 'system(sprintf("git commit -am \"SC Data Refresh - %s\"", Sys.Date()))'
+    - run: git commit -m "SC Data Refresh - $(date +%F)"
     - run: git push
     - name: Upload snapshot to release
       uses: svenstaro/upload-release-action@v2
