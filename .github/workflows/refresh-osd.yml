@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-22.04
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     # try fixing a specific firefox version 109.0 for now
     - run: |
@@ -50,13 +50,13 @@ jobs:
         unzip -Z1 OSD-data-snapshot.zip | grep -Fxq "OSD_$(date +%F).zip"
         unzip -p OSD-data-snapshot.zip osd-snapshot-manifest.json | grep -Fq "\"repository\":\"ncss-tech/OSDRegistry\""
         unzip -p OSD-data-snapshot.zip osd-snapshot-manifest.json | grep -Fq "\"commit_sha\":\"${OSD_SNAPSHOT_SHA}\""
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       with:
         name: OSD-data-snapshot
         path: "OSD-data-snapshot.zip"
     - run: Rscript -e 'system(sprintf("zip SC_%s.zip SC/*", Sys.Date()))'
     - run: zip SC-data-snapshot.zip SC_*.zip
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       with:
         name: SC-data-snapshot
         path: "SC-data-snapshot.zip"
