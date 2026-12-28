@@ -112,9 +112,11 @@ Mean Annual Precipitation: 1143 to 1400 millimeters (45 to 55 inches)
 
 GEOGRAPHICALLY ASSOCIATED SOILS: 
 Carnegie soil--have more than 5 percent, by volume, plinthite in the Bt horizons 
+Caroline soils--have mixed mineralogy and lack many ironstone nodules
 Esto soils--lack ironstone nodules and plinthite and have a thicker Bt horizon 
 Dothan soils--are fine-loamy, lack many ironstone nodules, and have more than 5 percent plinthite in the Bt horizon
 Fuquay soils--are fine-loamy and arenic, lack many ironstone nodules, and have more than 5 percent plinthite in the Bt horizon  
+Marlboro soils--lack many ironstone nodules 
 Tifton soils--are fine-loamy, and have more than 5 percent plinthite in the Bt horizon
 
 DRAINAGE AND SATURATED HYDRAULIC CONDUCTIVITY: 
@@ -135,7 +137,6 @@ Extent: Moderate
 SERIES ESTABLISHED: Lowndes County, Georgia; 1975.
 
 REMARKS: The 12/2026 revision updated the format.  No data was changed.
-
 Diagnostic horizons and soil characteristics recognized in this pedon are:
 Ochric epipedon--the zone from 0 to 20 centimeters (0 to 8 inches) (Ap horizon)
 Argillic horizon--the zone from 20 to 140 centimeters (8 to 55 inches) (Bt1, Bt2, Bt3, and BC horizons)
