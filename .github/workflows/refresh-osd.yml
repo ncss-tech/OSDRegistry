@@ -38,7 +38,12 @@ jobs:
     - run: git config user.email github-actions@github.com
     - run: git config user.name SeriesCuratorBot
     - run: git add OSD/*/*.txt
-    - run: git commit -m "OSD Data Refresh - $(date +%F)"
+    - run: |
+        if git diff --cached --quiet; then
+          echo "No OSD database changes to commit."
+        else
+          git commit -m "OSD Data Refresh - $(date +%F)"
+        fi
     - name: Build OSD snapshot from committed tree
       run: |
         echo "OSD_SNAPSHOT_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
@@ -61,7 +66,12 @@ jobs:
         name: SC-data-snapshot
         path: "SC-data-snapshot.zip"
     - run: git add SC/*
-    - run: git commit -m "SC Data Refresh - $(date +%F)"
+    - run: |
+        if git diff --cached --quiet; then
+          echo "No SC database changes to commit."
+        else
+          git commit -m "SC Data Refresh - $(date +%F)"
+        fi
     - run: git push
     - name: Upload snapshot to release
       uses: svenstaro/upload-release-action@v2
