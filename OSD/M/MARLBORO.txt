@@ -1,104 +1,166 @@
 LOCATION MARLBORO               SC+AL GA NC VA
 
 Established Series
-Rev. RLV
+Rev. RLV/ Rev. DTA
 12/2026
 
 MARLBORO SERIES
 
-
-The Marlboro series consists of very deep, well drained, moderately permeable, clayey soils that formed in marine sediments.  Slopes range from 0 to 15 percent.
+MLRA(s): 133A, 137
+Soil Survey Regional Office (SSRO) Responsible: Southeast
+Depth Class: Very deep
+Agricultural Drainage Class: Well drained 
+Index Surface Runoff: Low
+Saturated Hydraulic Conductivity Class: Moderately high
+Shrink-Swell Potential: Low
+Landscape: Coastal Plain
+Landform: Uplands
+Parent Material: Marine sediments 
+Slope: 0 to 15 percent
+Elevation (type location): 42 meters (138 feet)
+Mean Annual Air Temperature (type location): 18 degrees C (64 degrees F)
+Mean Annual Precipitation (type location): 1143 millimeters (45 inches)
 
 TAXONOMIC CLASS: Fine, kaolinitic, thermic Typic Paleudults
 
-TYPICAL PEDON:  Marlboro loamy sand--cultivated.
-(Colors are for moist soil.)
+TYPICAL PEDON: Marlboro loamy sand--cultivated. (Colors are for moist soil.)
 
-     Ap--0 to 9 inches; dark grayish brown (10YR 4/2) loamy sand; weak fine granular structure; very friable; many fine roots; moderately acid; abrupt smooth boundary.  (5 to 10 inches thick)
+  Ap--0 to 23 centimeters (0 to 9 inches); dark grayish brown (10YR 4/2) loamy sand; weak fine granular structure; very friable; many fine roots; moderately acid; abrupt smooth boundary. (13 to 25 centimeters (5 to 10 inches) thick)
 
-     Bt1--9 to 19 inches; strong brown (7.5YR 5/8) sandy clay; moderate medium subangular blocky structure; friable; few faint clay films on faces of peds and in old root channels; many fine roots and pores; few uncoated quartz sand grains; moderately acid; clear smooth boundary.
+  Bt1--23 to 48 centimeters (9 to 19 inches); strong brown (7.5YR 5/8) sandy clay; moderate medium subangular blocky structure; friable; few faint clay films on faces of peds and in old root channels; many fine roots and pores; few uncoated quartz sand grains; moderately acid; clear smooth boundary.
 
-     Bt2--19 to 39 inches; strong brown (7.5YR 5/8) sandy clay; moderate medium subangular blocky structure; friable; few faint clay films on faces of peds and in old root channels; common fine roots; few uncoated quartz sand grains; moderately acid; clear smooth boundary.
+  Bt2--48 to 99 centimeters (19 to 39 inches); strong brown (7.5YR 5/8) sandy clay; moderate medium subangular blocky structure; friable; few faint clay films on faces of peds and in old root channels; common fine roots; few uncoated quartz sand grains; moderately acid; clear smooth boundary.
 
-     Bt3--39 to 50 inches; strong brown (7.5YR 5/8) sandy clay; moderate medium subangular blocky structure; friable; common faint clay films on faces of peds; few fine roots and pores; few uncoated quartz sand grains; moderately acid; gradual smooth boundary.
+  Bt3--99 to 127 centimeters (39 to 50 inches); strong brown (7.5YR 5/8) sandy clay; moderate medium subangular blocky structure; friable; common faint clay films on faces of peds; few fine roots and pores; few uncoated quartz sand grains; moderately acid; gradual smooth boundary.
 
-     Bt4--50 to 60 inches; strong brown (7.5YR 5/8) sandy clay; common fine and medium distinct yellowish red (5YR 4/6) and yellowish brown (10YR 5/8) and few fine distinct red (2.5YR 4/8) mottles; moderate medium subangular blocky structure; friable; common faint clay films on faces of peds; few uncoated quartz sand grains; moderately acid; gradual smooth boundary.
+  Bt4--127 to 152 centimeters (50 to 60 inches); strong brown (7.5YR 5/8) sandy clay; common fine and medium distinct yellowish red (5YR 4/6) and yellowish brown (10YR 5/8) and few fine distinct red (2.5YR 4/8) mottles; moderate medium subangular blocky structure; friable; common faint clay films on faces of peds; few uncoated quartz sand grains; moderately acid; gradual smooth boundary.
 
-     Bt5--60 to 64 inches; mottled strong brown (7.5YR 5/6), yellowish brown (10YR 5/6), yellowish red (5YR 4/6), and red (2.5YR 4/8) sandy clay; few fine pale brown mottles; weak medium subangular blocky structure; friable, sticky; common uncoated quartz sand grains; about 2 percent nodules of plinthite; strongly acid; clear smooth boundary.
+  Bt5--152 to 163 centimeters (60 to 64 inches); mottled strong brown (7.5YR 5/6), yellowish brown (10YR 5/6), yellowish red (5YR 4/6), and red (2.5YR 4/8) sandy clay; few fine pale brown mottles; weak medium subangular blocky structure; friable, sticky; common uncoated quartz sand grains; about 2 percent nodules of plinthite; strongly acid; clear smooth boundary.
 
-     Bt6--64 to 72 inches; mottled brown (10YR 5/3) and red (2.5YR 4/6) sandy clay; common medium distinct gray (10YR 6/1) mottles; weak medium subangular blocky structure; friable; common uncoated quartz sand grains; about 2 percent nodules of plinthite; very strongly acid. (Bt horizon is more than 40 inches thick)
+  Bt6--163 to 183 centimeters (64 to 72 inches); mottled brown (10YR 5/3) and red (2.5YR 4/6) sandy clay; common medium distinct gray (10YR 6/1) mottles; weak medium subangular blocky structure; friable; common uncoated quartz sand grains; about 2 percent nodules of plinthite; very strongly acid. (Bt horizon is more than 102 centimeters (40 inches) thick)
 
-TYPE LOCATION:  Clarendon County, South Carolina; 3 miles southeast of Summerton 1/2 mile north of Davis Crossroads (County Roads 38 and 127) and 600 feet east of County Road 38.
+TYPE LOCATION: Clarendon County, South Carolina; 3 miles southeast of Summerton, 1/2 mile north of Davis Crossroads (County Roads 38 and 127) and 600 feet east of County Road 38.  USGS 
 
-RANGE IN CHARACTERISTICS:  Solum thickness is more than 60 inches.  The soil is very strongly acid to slightly acid in the A horizon and very strongly acid to moderately acid throughout the rest of the profile.  Some pedons have as much as 4 percent nodules of plinthite commonly at more than 50 inches below the surface.  Content of gravel ranges from 0 to 20 percent in the A and E horizons.
+Summerton, South Carolina topographic quadrangle.
+Latitude--33.5749
+Longitude-- -80.3282
+Datum--WGS84
 
-The A horizon has hue of 10YR, value of 4 or 5, and chroma of 1 to 4.  It is loamy sand, loamy fine sand, sandy loam, fine sandy loam, or very fine sandy loam in the fine-earth fraction.
+RANGE IN CHARACTERISTICS: 
+Solum thickness: Greater than 152 centimeters (60 inches) 
+Depth to Bedrock: Greater than 203 centimeters (80 inches)
+Rock Fragment Content: 0 to 20 percent, by volume in the A and E horizons; mostly gravel
+Soil Reaction: Very strongly acid to moderately acid, except where limed
+Plinthite Content: 0 to 4 percent in the Bt horizon below 127 centimeters (50 inches)
 
-The E horizon, where present, has hue of 10YR or 2.5Y, value of 5 to 7, and chroma of 3 to 5.  It is loamy sand, loamy fine sand, sandy loam, fine sandy loam, or very fine sandy loam in the fine-earth fraction.
+RANGE OF INDIVIDUAL HORIZONS:
+A horizon:
+Color--hue of 10YR, value of 4 or 5, chroma of 1 to 4 
+Texture (in the fine-earth fraction)--loamy sand, loamy fine sand, sandy loam, fine sandy loam, or very fine sandy loam 
 
-The Bt horizon has hue of 7.5YR or 10YR, value of 5 or 6, and chroma of 4 to 8.  The middle part of the Bt of many pedons has mottles in shades of in shades of red, brown, yellow, or gray.  The Bt horizon is clay loam, sandy clay, or clay.  Some pedons have thin layers of sandy clay loam in the upper part of the Bt horizon.
+E horizon: (if it occurs):
+Color--hue of 10YR or 2.5Y, value of 5 to 7, chroma of 3 to 5 
+Texture (in the fine-earth fraction)--loamy sand, loamy fine sand, sandy loam, fine sandy loam, or very fine sandy loam 
 
-The BC horizon, where present, has hue of 7.5YR or 10YR, value of 5 or 6, and chroma of 4 to 8. Iron accumulations in shades of red, yellow, and brown and iron or clay depletions in shades of gray range from few to many.  Texture is sandy loam, sandy clay loam, clay loam, sandy clay, or clay.
+Bt horizon: 
+Color--hue of 7.5YR or 10YR, value of 5 or 6, chroma of 4 to 8. The middle part of the Bt of many pedons has mottles in shades of red, brown, yellow, or gray. 
+Texture--clay loam, sandy clay, or clay. Some pedons have thin layers of sandy clay loam in the upper part of the Bt horizon.
 
-COMPETING SERIES:  These are the Dewey, Fullerton, Henderson, Lugoff, Summerton, and Waynesboro series in the same family and the Aycock, Carnegie, Caroline, Collegedale, Dothan, Esto, Faceville, Freemanville, Norfolk, Shubuta, Sunsweet, Tifton, Turbeville, and Varina series in similar families.  Dewey, Faceville, Fullerton, Summerton, and Waynesboro soils have dominant hue of 5YR or redder in the series control section.  Henderson soils have 10 percent or more coarse fragments of chert.  Lugoff soils have more than 15 percent rock fragments in the upper Bt horizon.  Aycock, Carnegie, Dothan, Norfolk, and Tifton soils have less than 35 percent clay in the particle-size control section.  Caroline, Collegedale, Shubuta, and Turbeville soils have mixed mineralogy.  Esto soils are mottled in the upper part of the Bt horizon.  Freemanville, Sunsweet, and Varina soils have a horizon with more than 5 percent plinthite within a depth of 60 inches.
+BC horizon: (if it occurs): 
+Color--hue of 7.5YR or 10YR, value of 5 or 6, and chroma of 4 to 8. 
+Texture--sandy loam, sandy clay loam, clay loam, sandy clay, or clay.
+Redoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron depletions in shades of gray
 
-GEOGRAPHIC SETTING:  Marlboro soils are on smooth uplands of the Coastal Plain, with slope gradients dominantly less than 6 percent, but ranging up to 15 percent.  The soil formed in clayey Coastal Plain sediments.  The mean annual temperature ranges from 59 to 66 degrees F., mean annual precipitation ranges from 38 to 50 inches, and the frost-free season ranges from 190 to 240 days.
+COMPETING SERIES: 
+Henderson soils--contain significant amounts of chert fragments 
+Lugoff soils--have more than 15 percent rock fragments in the upper Bt horizon. 
+Summerton soils--have a red subsoil 
 
-GEOGRAPHICALLY ASSOCIATED SOILS:  These are the competing Aycock, Carnegie, Dothan, Faceville, Norfolk, Tifton, and Varina series plus the Craven, Dunbar, Duplin, and Nankin series.  Craven and Duplin soils are Aquic Paleudults.  Dunbar soils are Aquults.  Nankin soils are Kanhapludults.
+GEOGRAPHIC SETTING: 
+Landscape: Coastal plain
+Landform: Uplands
+Parent Material: Marine sediments 
+Slope: 0 to 15 percent
+Elevation: 8 to 137 meters (25 to 450 feet)
+Frost Free Period: 190 to 240 days
+Mean Annual Air Temperature: 15 to 19 degrees C (59 to 66 degrees F)
+Mean Annual Precipitation: 965 to 1270 millimeters (38 to 50 inches)
 
-DRAINAGE AND PERMEABILITY:  Well drained; medium runoff; moderate permeability.
+GEOGRAPHICALLY ASSOCIATED SOILS: 
+Aycock soils--are fine silty 
+Carnegie soils--have a horizon with more than 5 percent plinthite within a depth of 60 inches
+Caroline soils--have mixed mineralogy
+Craven soils--are moderately well drained 
+Dothan soils--are fine-loamy and have a horizon with more than 5 percent plinthite within a depth of 60 inches
+Dunbar soils--are somewhat poorly drained
+Duplin soils--are moderately well drained
+Esto soils--have mottling in the upper Bt horizon
+Faceville soils--are red in color 
+Freemanville soils--have a horizon with more than 5 percent plinthite within a depth of 60 inches
+Fuquay soils--are arenic, fine-loamy, and have a horizon with more than 5 percent plinthite within a depth of 60 inches
+Nankin soils--have ironstone nodules in the A and upper Bt horizons
+Norfolk soils--are fine-loamy 
+Tifton soils--are fine-loamy and have a horizon with more than 5 percent plinthite within a depth of 60 inches
+Varina soils--have a horizon with more than 5 percent plinthite within a depth of 60 inches
 
-USE AND VEGETATION:  Most of these soils are cultivated.  Cotton, corn, soybeans, tobacco, peanuts, small grain, and hay are the principal crops.
+DRAINAGE AND SATURATED HYDRAULIC CONDUCTIVITY: 
+Agricultural Drainage Class: Well drained
+Index Surface Runoff: Low
+Saturated Hydraulic Conductivity Class: Moderately high 
 
-DISTRIBUTION AND EXTENT:  Coastal Plain of Alabama, Florida, Georgia, North Carolina, South Carolina, and Virginia.  The series is of moderate extent.
+USE AND VEGETATION: 
+Major Uses: Cropland 
+Dominant Vegetation: Cotton, corn, soybeans, tobacco, peanuts, small grain, and hay 
 
-MLRA SOIL SURVEY REGIONAL OFFICE (MO) RESPONSIBLE: Raleigh, North Carolina
+SOIL SURVEY REGIONAL OFFICE (SSRO) RESPONSIBLE: Auburn, Alabama 
 
-SERIES ESTABLISHED:  Richland County, South Carolina; 1916.
+DISTRIBUTION AND EXTENT: 
+Distribution: Alabama, Florida, Georgia, North Carolina, South Carolina, and Virginia 
+Extent: Moderate 
 
-REMARKS:  Diagnostic horizons and features recognized in this pedon are:
-
-Ochric epipedon - the zone from the surface of the soil to 9 inches (Ap horizon)
-
-Argillic horizon - the zone from 9 to 72 inches (Bt1, Bt2, Bt3, Bt4, Bt5 and Bt6 horizons)
-
-MLRA = 133A, 153A
+SERIES ESTABLISHED: Richland County, South Carolina; 1916.
+REMARKS: The 12/2026 revision updated the format.  No data was changed.
+Diagnostic horizons and soil characteristics recognized in this pedon are:
+Ochric epipedon--the zone 0 to 23 centimeters (0 to 9 inches) (Ap horizon)
+Argillic horizon--the zone from 23 to 183 (9 to 72 inches) (Bt1, Bt2, Bt3, Bt4, Bt5 and Bt6 horizons)
 
 ADDITIONAL DATA:
 
 TABULAR SERIES DATA:
-
 SOI-5  Soil Name   Slope  Airtemp FrFr/Seas Precip  Elevation
-SC0062 MARLBORO    0- 15   59- 66  190-240  38- 50    25- 450 
-SC0130 MARLBORO    0- 10   59- 66  190-240  38- 50   100- 450 
+SC0062 MARLBORO    0-15   59-66    190-240  38-50    25-450 
+SC0130 MARLBORO    0-15   59-66    190-240  38-50   100-450 
 
-SOI-5  FloodL FloodH Watertable Kind   Months  Bedrock Hardness
-SC0062 NONE          6.0-6.0              -     60-60        
-SC0130 NONE          4.0-6.0  APPARENT DEC-MAR  60-60        
+SOI-5  FloodL FloodH Watertable  Kind     Months    Bedrock  Hardness
+SC0062 NONE          >6.0                            >60        
+SC0130 NONE          4.0-6.0    APPARENT   DEC-MAR   >60        
 
-SOI-5  Depth  Texture                3-Inch  No-10  Clay%   -CEC-
-SC0062  0- 9  LS LFS                  0-  0  95-100  2-10  .5-  2
-SC0062  0- 9  SL FSL VFSL             0-  0  95-100  5-20   1-  4
-SC0062  0- 9  SCL L CL                 -     95-100 10-30   2-  6
-SC0062  9-60  SC CL C                 0-  0  95-100 35-65   7- 13
-SC0062 60-72  SCL SC C                0-  0  95-100 30-60   6- 12
-SC0130  0- 9  LS LFS                  0-  0  95-100  2-10  .5-  2
-SC0130  0- 9  SL FSL VFSL             0-  0  95-100  5-20   1-  4
-SC0130  0- 9  SCL L CL                 -     95-100 10-30   2-  6
-SC0130  9-60  SC CL C                 0-  0  95-100 35-65   7- 13
-SC0130 60-72  SCL SC C                0-  0  95-100 30-60   6- 12
+SOI-5  Depth  Texture                3-Inch  No-10    Clay%  -CEC-
+SC0062  0-9   LS LFS                  0-0    95-100   2-10   .5-2
+SC0062  0-9   SL FSL VFSL             0-0    95-100   5-20    1-4
+SC0062  0-9   SCL L CL                 -     95-100  10-30    2-6
+SC0062  9-60  SC CL C                 0-0    95-100  35-65    7-13
+SC0062 60-72  SCL SC C                0-0    95-100  30-60    6-12
+
+SC0130  0-9   LS LFS                  0-0    95-100   2-10   .5-2
+SC0130  0-9   SL FSL VFSL             0-0    95-100   5-20    1-4
+SC0130  0-9   SCL L CL                 -     95-100  10-30    2-6
+SC0130  9-60  SC CL C                 0-0    95-100  35-65    7-13
+SC0130 60-72  SCL SC C                0-0    95-100  30-60    6-12
 
 SOI-5  Depth    -pH-     O.M.  Salin  Permeab   Shnk-Swll
-SC0062  0- 9  5.1- 6.5  .5-2.  0- 0   6.0-  20  LOW      
-SC0062  0- 9  5.1- 6.5  .5-2.  0- 0   2.0- 6.0  LOW      
-SC0062  0- 9  5.1- 6.5  .5-1.  0- 0   0.6- 2.0  LOW      
-SC0062  9-60  4.5- 6.0    -    0- 0   0.6- 2.0  LOW      
-SC0062 60-72  4.5- 6.0    -    0- 0   0.6- 2.0  LOW      
-SC0130  0- 9  5.1- 6.5  .5-2.  0- 0   6.0-  20  LOW      
-SC0130  0- 9  5.1- 6.5  .5-2.  0- 0   2.0- 6.0  LOW      
-SC0130  0- 9  5.1- 6.5  .5-1.  0- 0   0.6- 2.0  LOW      
-SC0130  9-60  4.5- 6.0    -    0- 0   0.6- 2.0  LOW      
-SC0130 60-72  4.5- 6.0    -    0- 0   0.6- 2.0  LOW       
+SC0062  0-9   5.1-6.5   .5-2.  0-0   6.0-20      LOW      
+SC0062  0-9   5.1-6.5   .5-2.  0-0   2.0-6.0     LOW      
+SC0062  0-9   5.1-6.5   .5-1.  0-0   0.6-2.0     LOW      
+SC0062  9-60  4.5-6.0     -    0-0   0.6-2.0     LOW      
+SC0062 60-72  4.5-6.0     -    0-0   0.6-2.0     LOW      
 
+SC0130  0-9   5.1-6.5   .5-2.  0-0   6.0-20      LOW      
+SC0130  0-9   5.1-6.5   .5-2.  0-0   2.0-6.0     LOW      
+SC0130  0-9   5.1-6.5   .5-1.  0-0   0.6-2.0     LOW      
+SC0130  9-60  4.5-6.0     -    0-0   0.6-2.0     LOW      
+SC0130 60-72  4.5-6.0     -    0-0   0.6-2.0     LOW       
+
+________________________________________
 National Cooperative Soil Survey
 U.S.A.
